@@ -1,0 +1,82 @@
+<html>
+<head>
+  <title>Valentine Surprise 💘</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffe6eb;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .popup {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      text-align: center;
+      width: 300px;
+    }
+
+    button {
+      padding: 10px 18px;
+      margin: 10px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    .no {
+      background: #ddd;
+    }
+
+    #response {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body onload="openPopup()">
+
+  <div class="popup" id="valPopup">
+    <h2>💖 Valentine Surprise 💖</h2>
+    <p>
+      Kya tum mere saath  
+      Valentine’s Week ke saare special days spend karogi? 😌
+    </p>
+
+    <button class="yes" onclick="yesClicked()">Yes 💘</button>
+    <button class="no" onclick="noClicked()">No 🙈</button>
+
+    <div id="response"></div>
+  </div>
+
+  <script>
+    function openPopup() {
+      document.getElementById("valPopup").style.display = "block";
+    }
+
+    function yesClicked() {
+      document.getElementById("response").innerHTML =
+        "Yayyy!! 🥰💃<br>Ab toh Valentine’s Week officially booked hai 😍💖";
+    }
+
+    function noClicked() {
+      document.getElementById("response").innerHTML =
+        "Soch lo ache se… 😏<br>No ka button thoda galat jagah aa gaya lagta hai 🤭❤️";
+    }
+  </script>
+
+</body>
+</html>
